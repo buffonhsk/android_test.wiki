@@ -3,3 +3,7 @@
 * Minimum SKD는 16(Jelly Bean)으로 만듬
 * 나머지 세팅은 그대로..
 * Activity 는 Empty Activity로 만드는게 작업하
+
+
+***
+dd
